@@ -288,6 +288,22 @@ A comprehensive and well-organized list of free LLM inference resources accessib
 | Gemini 2.0 Flash Thinking Experimental | - |
 | Gemini 2.0 Pro Experimental | - |
 
+### OpenClaw AI
+
+**URL**: https://ai.trxenergy.vip — OpenAI-compatible, no account, no API key, no credit card.
+
+**Limits/Notes**: 50,000 sats free credits per day per IP (L402), then pay-per-token over Lightning.
+
+| Model Name | Model Limits |
+|------------|--------------|
+| deepseek-r1 | 50,000 sats/day/IP free |
+| qwen3.6-27b | 50,000 sats/day/IP free |
+| codellama-13b | 50,000 sats/day/IP free |
+| llama3 | 50,000 sats/day/IP free |
+| llama2 | 50,000 sats/day/IP free |
+| openchat-7b | 50,000 sats/day/IP free |
+| qwen2.5-1.5b | 50,000 sats/day/IP free |
+
 ## Providers with Trial Credits
 
 ### Together
